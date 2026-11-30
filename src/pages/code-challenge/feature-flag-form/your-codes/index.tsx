@@ -170,7 +170,7 @@ function Sortable({ index, query, onChange, isChild = false }: { index: number; 
         </button>
         <button
           type="button"
-          className="bg-gray-500 h-8 w-14 rounded-[4px] text-sm flex items-center justify-center text-white hover:bg-gray-600"
+          className="bg-gray-500 h-8 w-16 rounded-[4px] text-sm flex items-center justify-center text-white hover:bg-gray-600"
           onClick={() => {
             const newQuery = createQuery()
             onChange(query.map((item, itemIndex) => itemIndex === index ? {
